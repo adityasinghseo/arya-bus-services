@@ -471,7 +471,7 @@ export default function FleetPage({ onOpenLightbox }) {
 
   // Helper to construct contextual WhatsApp message
   const createWhatsAppLink = (vehicleName, regNo) => {
-    let text = `Hello Aarya Tourist Service, I would like to check availability and tariff for *${vehicleName}*`;
+    let text = `Hello Arya Tourist Service, I would like to check availability and tariff for *${vehicleName}*`;
     if (regNo && regNo !== 'Verified Fleet') {
       text += ` (Reg: ${regNo})`;
     }
@@ -480,7 +480,7 @@ export default function FleetPage({ onOpenLightbox }) {
   };
 
   const createCategoryWhatsAppLink = (catName) => {
-    const text = `Hello Aarya Tourist Service, I am interested in checking availability and booking for the *${catName}* category.\n\nPlease share options and booking process.`;
+    const text = `Hello Arya Tourist Service, I am interested in checking availability and booking for the *${catName}* category.\n\nPlease share options and booking process.`;
     return getWhatsAppUrl(text);
   };
 
@@ -577,11 +577,11 @@ export default function FleetPage({ onOpenLightbox }) {
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight mb-4 text-white">
-            Our Luxury Fleet
+            Bus on Rent – Our Luxury Fleet
           </h1>
           
           <p className="text-sm sm:text-base text-gray-300 max-w-2xl mx-auto font-normal leading-relaxed">
-            Every vehicle below is an actual bus from the AARYA TOURIST SERVICE fleet. Browse by category, inspect seating layouts, check real exterior & interior photos, and enquire directly on WhatsApp.
+            Every vehicle below is an actual bus on rent from the ARYA TOURIST SERVICE fleet, available for pickup across Delhi, Gurgaon, Noida, Faridabad, and outstation routes. Browse by category, check real photos, and enquire on WhatsApp.
           </p>
 
           {/* Quick Metrics Bar */}
@@ -910,7 +910,7 @@ export default function FleetPage({ onOpenLightbox }) {
               Quality Assurance
             </span>
             <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-gray-900">
-              Why Book Directly with Aarya Tourist Service?
+              Why Book Directly with Arya Tourist Service?
             </h2>
           </div>
 
@@ -963,7 +963,7 @@ export default function FleetPage({ onOpenLightbox }) {
               </p>
               <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
                 <a
-                  href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to book a bus. Please share availability and rates.")}
+                  href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to book a bus. Please share availability and rates.")}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-orange-gradient px-6 py-3 rounded-xl text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 shadow-md hover:brightness-105 transition-all"

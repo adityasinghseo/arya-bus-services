@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { 
   ShieldCheck, Armchair, UserCheck, MessageSquare, 
-  Clock, Compass, Sparkles, HeartHandshake, CheckCircle2 
+  Clock, Compass, Sparkles, HeartHandshake, CheckCircle2, Phone 
 } from 'lucide-react';
 import WhatsAppIcon from '../components/icons/WhatsAppIcon';
 import { getWhatsAppUrl } from '../utils/whatsapp';
@@ -48,7 +48,7 @@ export default function AboutPage() {
       <div className="bg-gray-900 text-white py-16 sm:py-20 text-center relative overflow-hidden">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <span className="text-xs font-bold uppercase tracking-widest text-[#FF7900] block mb-2">
-            Aarya Tourist Service
+            Arya Tourist Service
           </span>
           <h1 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight mb-4">
             About Our Company
@@ -72,7 +72,7 @@ export default function AboutPage() {
                 Your Journey, Our Responsibility.
               </h2>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-                At <strong className="text-gray-900 font-semibold">AARYA TOURIST SERVICE</strong>, we believe every group journey should be an enjoyable experience from the moment you board until you reach your destination. Whether you are traveling for a sacred pilgrimage, organizing a multi-day corporate conference, or coordinating conveyance for a wedding, our coaches are prepared to deliver maximum comfort.
+                At <strong className="text-gray-900 font-semibold">ARYA TOURIST SERVICE</strong>, we believe every group journey should be an enjoyable experience from the moment you board until you reach your destination. Whether you are traveling for a sacred pilgrimage, organizing a multi-day corporate conference, or coordinating conveyance for a wedding, our coaches are prepared to deliver maximum comfort.
               </p>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
                 We take pride in our well-kept fleet of Volvo coaches, deluxe AC buses, and Force Travellers, paired with courteous chauffeurs who respect your itinerary and passenger safety.
@@ -97,7 +97,7 @@ export default function AboutPage() {
             <div className="relative rounded-2xl overflow-hidden shadow-lg border border-gray-200">
               <img
                 src="/images/hero-bus-hd.jpg"
-                alt="Aarya Tourist Service Luxury Coach"
+                alt="Arya Tourist Service Luxury Coach"
                 className="w-full h-80 sm:h-96 object-cover"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/80 to-transparent p-6 text-white">
@@ -123,7 +123,7 @@ export default function AboutPage() {
               Our Core Strengths
             </span>
             <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-gray-900">
-              Why Travellers Rely on Aarya
+              Why Travellers Rely on Arya
             </h2>
           </div>
 
@@ -156,17 +156,26 @@ export default function AboutPage() {
       <section className="py-14 bg-white text-center">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-base text-gray-700 italic mb-6">
-            &ldquo;Every seat booked with AARYA TOURIST SERVICE represents our personal commitment to punctual, respectful, and safe transportation.&rdquo;
+            &ldquo;Every seat booked with ARYA TOURIST SERVICE represents our personal commitment to punctual, respectful, and safe transportation.&rdquo;
           </p>
-          <a
-            href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to enquire about bus rental.")}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-orange-gradient px-7 py-3 rounded-xl text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
-          >
-            <WhatsAppIcon className="w-4 h-4 fill-white" />
-            <span>Talk With Our Team on WhatsApp</span>
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <a
+              href="tel:+917500591700"
+              className="px-6 py-3 rounded-xl border border-gray-300 hover:bg-gray-50 text-gray-900 text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors"
+            >
+              <Phone className="w-3.5 h-3.5 text-[#FF7900]" />
+              <span>Call +91 75005 91700</span>
+            </a>
+            <a
+              href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to enquire about bus rental.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-orange-gradient px-7 py-3 rounded-xl text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
+            >
+              <WhatsAppIcon className="w-4 h-4 fill-white" />
+              <span>Talk With Our Team on WhatsApp</span>
+            </a>
+          </div>
         </div>
       </section>
 

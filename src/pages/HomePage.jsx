@@ -6,7 +6,7 @@ import Hero from '../components/Hero';
 import WhyChooseUs from '../components/WhyChooseUs';
 import Destinations from '../components/Destinations';
 import Gallery from '../components/Gallery';
-import Testimonials from '../components/Testimonials';
+import FAQSection from '../components/FAQSection';
 import { createServiceEnquiryMessage, createVehicleEnquiryMessage, getWhatsAppUrl } from '../utils/whatsapp';
 
 export default function HomePage({ onOpenLightbox }) {
@@ -32,7 +32,7 @@ export default function HomePage({ onOpenLightbox }) {
       name: "27 Seater Luxury Bus",
       capacity: "26, 27 & 29 Seater",
       regNo: "UK07PA4509",
-      description: "Official Aarya Tourist Bus Service coach with clean white exterior and powerful AC.",
+      description: "Official Arya Tourist Bus Service coach with clean white exterior and powerful AC.",
       image: "/images/fleet/vehicles/coach-27s-uk07pa4509/photo-2.jpg",
       tag: "Pushback Coach"
     },
@@ -52,7 +52,7 @@ export default function HomePage({ onOpenLightbox }) {
       title: "Tourist Bus Rental",
       description: "Comfortable, air-conditioned coaches for intercity holiday tours, family sightseeing, and outstation packages.",
       image: "/images/fleet/coach-27s-aarya-official.jpg",
-      alt: "Aarya Tourist Bus Rental Coach"
+      alt: "Arya Tourist Bus Rental Coach"
     },
     {
       title: "Wedding Transportation",
@@ -91,10 +91,10 @@ export default function HomePage({ onOpenLightbox }) {
                 OUR FLEET
               </span>
               <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-gray-900 tracking-tight">
-                Verified Vehicle Categories
+                Bus on Rent – Verified Vehicle Categories
               </h2>
               <p className="text-xs sm:text-sm text-gray-600 mt-1">
-                Actual photographs of our tourist buses and tempo travellers.
+                Actual photographs of our AC &amp; Non-AC tourist buses and tempo travellers available across Delhi, Gurgaon, Noida &amp; Faridabad.
               </p>
             </div>
             <Link
@@ -147,7 +147,7 @@ export default function HomePage({ onOpenLightbox }) {
                 {/* Actions: View Fleet & Enquire Now */}
                 <div className="p-4 pt-0 flex items-center gap-2">
                   <Link
-                    to="/fleet"
+                    to={vehicle.name === 'Luxury Traveller' ? '/tempo-traveller-on-rent-delhi-ncr' : '/fleet'}
                     className="flex-1 py-2 px-2.5 rounded-xl bg-gray-50 hover:bg-gray-100 text-gray-700 text-xs font-semibold text-center transition-colors border border-gray-100"
                   >
                     View Details
@@ -186,17 +186,17 @@ export default function HomePage({ onOpenLightbox }) {
                 OUR SERVICES
               </span>
               <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-gray-900 tracking-tight">
-                Transportation for Every Occasion
+                Bus on Rent for Every Occasion
               </h2>
               <p className="text-xs sm:text-sm text-gray-600 mt-1">
-                Reliable travel solutions tailored for group mobility and outstation tours.
+                Reliable tourist bus on rent for weddings, corporate offsites, family tours &amp; outstation trips from Delhi NCR.
               </p>
             </div>
             <Link
-              to="/services"
+              to="/bus-on-rent-delhi-ncr"
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF7900] hover:text-[#FF3D18] self-start sm:self-auto"
             >
-              <span>Explore All Services</span>
+              <span>Bus on Rent in Delhi NCR</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -256,9 +256,9 @@ export default function HomePage({ onOpenLightbox }) {
       <Gallery onOpenLightbox={onOpenLightbox} />
 
       {/* ======================================================== */}
-      {/* 6. CUSTOMER TESTIMONIALS (Light Grey Background)         */}
+      {/* 6. FREQUENTLY ASKED QUESTIONS (Light Grey Background)    */}
       {/* ======================================================== */}
-      <Testimonials />
+      <FAQSection />
 
     </div>
   );

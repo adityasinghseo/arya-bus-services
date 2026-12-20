@@ -8,25 +8,25 @@ export default function Services() {
       title: "Tourist Bus Rental",
       description: "Comfortable and spacious tourist coaches for intercity sightseeing and long-distance outstation journeys.",
       image: "/images/hero-bus-hd.jpg",
-      alt: "Aarya Tourist Service Luxury Coach"
+      alt: "Arya Tourist Service Luxury Coach"
     },
     {
       title: "Wedding Transportation",
       description: "Reliable and coordinated guest conveyance, hotel shuttles, and baraat transport for your special celebrations.",
       image: "/images/fleet/coach-33s-white-premium.jpg",
-      alt: "Aarya Tourist 33 Seater Premium Wedding Coach"
+      alt: "Arya Tourist 33 Seater Premium Wedding Coach"
     },
     {
       title: "Corporate Travel",
       description: "Punctual executive coaches for company retreats, conferences, employee outings, and factory visits.",
       image: "/images/fleet/coach-53s-semi-volvo-gold.jpg",
-      alt: "Aarya Tourist 53 Seater Executive Travel Coach"
+      alt: "Arya Tourist 53 Seater Executive Travel Coach"
     },
     {
       title: "Family & Group Tours",
       description: "Hassle-free group holiday travel across heritage circuits, pilgrimage destinations, and hill stations.",
       image: "/images/fleet/traveller-luxury-white.jpg",
-      alt: "Aarya Tourist Luxury Force Traveller"
+      alt: "Arya Tourist Luxury Force Traveller"
     }
   ];
 

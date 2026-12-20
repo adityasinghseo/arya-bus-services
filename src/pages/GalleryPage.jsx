@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Maximize2 } from 'lucide-react';
+import { Maximize2, Phone } from 'lucide-react';
 import WhatsAppIcon from '../components/icons/WhatsAppIcon';
 import { getWhatsAppUrl } from '../utils/whatsapp';
 
@@ -9,11 +9,11 @@ export default function GalleryPage({ onOpenLightbox }) {
   const galleryItems = [
     {
       id: 1,
-      title: "Official Aarya Tourist Coach",
+      title: "Official Arya Tourist Coach",
       category: "fleet",
       categoryLabel: "Our Fleet",
       image: "/images/fleet/vehicles/coach-27s-uk07pa4509/photo-2.jpg",
-      caption: "Official Aarya Tourist Bus Service 27 seater pushback coach (UK07PA4509)."
+      caption: "Official Arya Tourist Bus Service 27 seater pushback coach (UK07PA4509)."
     },
     {
       id: 2,
@@ -28,7 +28,7 @@ export default function GalleryPage({ onOpenLightbox }) {
       title: "33 Seater Business Class Coach",
       category: "fleet",
       categoryLabel: "Our Fleet",
-      image: "/images/fleet/vehicles/coach-33s-uk08pa-5553/photo-2.jpg",
+      image: "/images/fleet/vehicles/coach-33s-uk08-pa-5553/photo-2.jpg",
       caption: "Executive 33 seater luxury coach (UK08 PA 5553) with dual air-conditioning."
     },
     {
@@ -37,7 +37,7 @@ export default function GalleryPage({ onOpenLightbox }) {
       category: "fleet",
       categoryLabel: "Our Fleet",
       image: "/images/fleet/vehicles/coach-33s-uk08-pa-8881/photo-1.jpg",
-      caption: "Aarya Tourist Service BharatBenz luxury touring coach (UK08-PA-8881)."
+      caption: "Arya Tourist Service BharatBenz luxury touring coach (UK08-PA-8881)."
     },
     {
       id: 5,
@@ -77,7 +77,7 @@ export default function GalleryPage({ onOpenLightbox }) {
       category: "fleet",
       categoryLabel: "Our Fleet",
       image: "/images/fleet/vehicles/coach-51s-uk08pa-5051/photo-2.jpg",
-      caption: "Aarya 51 seater AC deluxe coach (UK08PA 5051) for large tour groups."
+      caption: "Arya 51 seater AC deluxe coach (UK08PA 5051) for large tour groups."
     },
     {
       id: 10,
@@ -164,7 +164,7 @@ export default function GalleryPage({ onOpenLightbox }) {
       <div className="bg-gray-900 text-white py-14 sm:py-18 text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#FF7900] block mb-1.5">
-            AARYA TOURIST SERVICE
+            ARYA TOURIST SERVICE
           </span>
           <h1 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight mb-3">
             Vehicle & Tour Gallery
@@ -223,9 +223,9 @@ export default function GalleryPage({ onOpenLightbox }) {
                 </div>
 
                 <div className="p-4">
-                  <h3 className="text-base font-bold text-gray-900 mb-1 leading-snug">
+                  <h2 className="text-base font-bold text-gray-900 mb-1 leading-snug">
                     {item.title}
-                  </h3>
+                  </h2>
                   <p className="text-xs text-gray-600 line-clamp-2">
                     {item.caption}
                   </p>
@@ -242,15 +242,24 @@ export default function GalleryPage({ onOpenLightbox }) {
             <p className="text-xs text-gray-500 mb-4">
               Send us the vehicle name or photograph on WhatsApp to check date availability and get an instant quote.
             </p>
-            <a
-              href={getWhatsAppUrl("Hello Aarya Tourist Service, I saw your vehicle gallery and would like to enquire about bus availability.")}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-orange-gradient px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
-            >
-              <WhatsAppIcon className="w-4 h-4" fill="white" />
-              <span>Enquire on WhatsApp</span>
-            </a>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <a
+                href="tel:+917500591700"
+                className="px-5 py-2.5 rounded-xl border border-gray-300 hover:bg-gray-50 text-gray-800 text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors"
+              >
+                <Phone className="w-3.5 h-3.5 text-[#FF7900]" />
+                <span>Call +91 75005 91700</span>
+              </a>
+              <a
+                href={getWhatsAppUrl("Hello Arya Tourist Service, I saw your vehicle gallery and would like to enquire about bus availability.")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-orange-gradient px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
+              >
+                <WhatsAppIcon className="w-4 h-4" fill="white" />
+                <span>Enquire on WhatsApp</span>
+              </a>
+            </div>
           </div>
 
         </div>

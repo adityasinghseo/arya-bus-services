@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Phone, MapPin, Send, ExternalLink, Clock, ShieldCheck } from 'lucide-react';
 import InstagramIcon from '../components/icons/InstagramIcon';
 import WhatsAppIcon from '../components/icons/WhatsAppIcon';
@@ -16,7 +17,7 @@ export default function ContactPage() {
     destination: '',
     travelDate: '',
     returnDate: '',
-    passengers: '10-25',
+    passengers: '13 - 17 Passengers',
     vehiclePreference: 'Volvo Luxury Coach',
     tripType: 'Round Trip',
     requirements: ''
@@ -37,13 +38,13 @@ export default function ContactPage() {
       <div className="bg-gray-900 text-white py-16 sm:py-20 text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="text-xs font-bold uppercase tracking-widest text-[#FF7900] block mb-2">
-            Aarya Tourist Service
+            Arya Tourist Service
           </span>
           <h1 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight mb-4">
-            Contact Us
+            Book a Bus on Rent – Contact Us
           </h1>
           <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto font-normal">
-            Reach out for coach availability, custom quotations, and seamless booking assistance.
+            Get a fast quote for bus on rent in Delhi, Gurgaon, Noida, Faridabad &amp; outstation trips. Call or message us directly on WhatsApp.
           </p>
         </div>
       </div>
@@ -65,30 +66,37 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-700">
-                      WhatsApp & Mobile
+                      Call & WhatsApp
                     </span>
                     <a
-                      href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to inquire about booking.")}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-lg font-bold text-gray-900 hover:text-emerald-600 block"
+                      href={`tel:+${ATS_PHONE}`}
+                      className="text-lg font-bold text-gray-900 hover:text-[#FF7900] block"
                     >
                       {ATS_DISPLAY_PHONE}
                     </a>
                   </div>
                 </div>
                 <p className="text-xs text-gray-600 leading-relaxed mb-4">
-                  Chat directly with our transport coordinator for instant quotation and coach availability.
+                  Call or chat directly with our transport coordinator for instant quotation and coach availability.
                 </p>
-                <a
-                  href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to inquire about booking.")}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full btn-orange-gradient py-2.5 px-4 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-2"
-                >
-                  <WhatsAppIcon className="w-4 h-4 fill-white" />
-                  <span>Chat on WhatsApp</span>
-                </a>
+                <div className="grid grid-cols-2 gap-2.5">
+                  <a
+                    href={`tel:+${ATS_PHONE}`}
+                    className="py-2.5 px-3 rounded-xl border border-gray-300 hover:bg-gray-50 text-gray-900 text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5 transition-colors"
+                  >
+                    <Phone className="w-3.5 h-3.5 text-[#FF7900]" />
+                    <span>Call Now</span>
+                  </a>
+                  <a
+                    href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to inquire about booking.")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-orange-gradient py-2.5 px-3 rounded-xl text-xs font-bold uppercase tracking-wider flex items-center justify-center gap-1.5"
+                  >
+                    <WhatsAppIcon className="w-3.5 h-3.5 fill-white" />
+                    <span>WhatsApp</span>
+                  </a>
+                </div>
               </div>
 
               {/* Instagram Card */}
@@ -136,7 +144,7 @@ export default function ContactPage() {
                       Google Maps Location
                     </span>
                     <div className="text-base font-bold text-gray-900">
-                      Aarya Tourist Service
+                      Arya Tourist Service
                     </div>
                   </div>
                 </div>
@@ -314,6 +322,13 @@ export default function ContactPage() {
                   <span>Get Best Quote on WhatsApp</span>
                   <Send className="w-3.5 h-3.5" />
                 </button>
+
+                <p className="text-[11px] text-gray-500 text-center pt-1">
+                  By submitting, you agree to share your details via WhatsApp for your enquiry. Read our{' '}
+                  <Link to="/privacy-policy" className="text-[#FF7900] hover:underline font-medium">
+                    Privacy Policy
+                  </Link>.
+                </p>
 
               </form>
             </div>

@@ -145,7 +145,7 @@ export const fleetCategories = [
       },
       {
         "id": "coach-27s-uk07pa4509",
-        "name": "27 Seater Official Aarya Tourist Coach",
+        "name": "27 Seater Official Arya Tourist Coach",
         "regNo": "UK07PA4509",
         "capacity": "27 Passengers",
         "seatingNum": 27,

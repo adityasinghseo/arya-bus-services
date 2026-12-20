@@ -1,27 +1,40 @@
 <!doctype html>
 <html lang="en" class="scroll-smooth">
   <head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5SXT7BCQ');</script>
+    <!-- End Google Tag Manager -->
     <meta charset="UTF-8" />
     <link rel="icon" type="image/jpeg" href="/logo.jpg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="3rCYuWVsXWVml_9p8g5GLmm-tWMTVH0oaOjxWRoQkcs" />
     
     <!-- Primary SEO Meta Tags -->
-    <title>AARYA TOURIST SERVICE | Luxury On Wheels – Premium Bus Rental & Tourist Transportation</title>
-    <meta name="title" content="AARYA TOURIST SERVICE | Luxury On Wheels – Premium Bus Rental & Tourist Transportation" />
-    <meta name="description" content="Experience grand luxury on wheels with AARYA TOURIST SERVICE. Premium tourist buses, luxury Volvo & BharatBenz coaches, tempo travellers, and AC sleepers for weddings, corporate tours, religious yatras, and outstation trips." />
-    <meta name="keywords" content="Aarya Tourist Service, Luxury Bus Rental, Tourist Bus Rental, Bus on Rent, AC Bus Rental, Luxury Tourist Bus, Bus Rental for Wedding, Bus Rental for Corporate Events, Tempo Traveller Rental, Group Travel Bus Service, Tourist Bus Service in India, Volvo bus rental, BharatBenz tourist bus" />
-    <meta name="author" content="AARYA TOURIST SERVICE" />
+    <title>ARYA TOURIST SERVICE | Luxury On Wheels – Premium Bus Rental & Tourist Transportation</title>
+    <meta name="title" content="ARYA TOURIST SERVICE | Luxury On Wheels – Premium Bus Rental & Tourist Transportation" />
+    <meta name="description" content="Experience grand luxury on wheels with ARYA TOURIST SERVICE. Premium tourist buses, luxury Volvo & BharatBenz coaches, tempo travellers, and AC sleepers for weddings, corporate tours, religious yatras, and outstation trips." />
+    <meta name="keywords" content="Arya Tourist Service, Luxury Bus Rental, Tourist Bus Rental, Bus on Rent, AC Bus Rental, Luxury Tourist Bus, Bus Rental for Wedding, Bus Rental for Corporate Events, Tempo Traveller Rental, Group Travel Bus Service, Tourist Bus Service in India, Volvo bus rental, BharatBenz tourist bus" />
+    <meta name="author" content="ARYA TOURIST SERVICE" />
     <meta name="robots" content="index, follow" />
+
+    <!-- Canonical & Preload LCP Hero Image -->
+    <link rel="canonical" href="https://aryabusservice.com/" />
+    <link rel="preload" as="image" href="/images/hero-bus-hd.jpg" fetchpriority="high" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="AARYA TOURIST SERVICE | Luxury On Wheels" />
+    <meta property="og:url" content="https://aryabusservice.com/" />
+    <meta property="og:title" content="ARYA TOURIST SERVICE | Luxury On Wheels" />
     <meta property="og:description" content="Premium tourist bus rental and luxury transportation solutions. From Volvo coaches to Tempo Travellers, travel in comfort and style." />
     <meta property="og:image" content="/logo.jpg" />
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:title" content="AARYA TOURIST SERVICE | Luxury On Wheels" />
+    <meta property="twitter:title" content="ARYA TOURIST SERVICE | Luxury On Wheels" />
     <meta property="twitter:description" content="Premium bus rental, luxury coaches, tempo travellers & tourist transportation across India." />
     <meta property="twitter:image" content="/logo.jpg" />
 
@@ -35,7 +48,8 @@
     {
       "@context": "https://schema.org",
       "@type": "TravelAgency",
-      "name": "AARYA TOURIST SERVICE",
+      "name": "ARYA TOURIST SERVICE",
+      "url": "https://aryabusservice.com/",
       "alternateName": "ATS Luxury Bus Services",
       "description": "Grand-quality premium bus rental and tourist transportation website offering luxury coaches, Volvo, BharatBenz, Tempo Travellers, and AC buses.",
       "telephone": "+917500591700",
@@ -81,6 +95,46 @@
         ]
       }
     }
+    </script>
+    <!-- Arya Tourist Service: Google Ads tracking. Paste just before </head> in the site's index.html. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18552985752"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'AW-18552985752');
+
+      (function () {
+        var CALL = 'AW-18552985752/P_fnCK6159AdEJix4I5F';      // Website call button click
+        var WHATSAPP = 'AW-18552985752/JswhCLG159AdEJix4I5F';  // Website WhatsApp button click
+        var FORM = 'AW-18552985752/fj70CO778dAdEJix4I5F';      // Website enquiry form (WhatsApp)
+        var WA = /^https?:\/\/(wa\.me|api\.whatsapp\.com)\//i;
+        var submitting = false;
+
+        function send(id) { gtag('event', 'conversion', { send_to: id }); }
+
+        // Call and WhatsApp links
+        document.addEventListener('click', function (e) {
+          var a = e.target.closest && e.target.closest('a[href]');
+          if (!a) return;
+          var url = a.getAttribute('href');
+          if (/^tel:/i.test(url)) send(CALL);
+          else if (WA.test(url)) send(WHATSAPP);
+        }, true);
+
+        // Remember that a form is being submitted, only while its own handler runs
+        document.addEventListener('submit', function () {
+          submitting = true;
+          setTimeout(function () { submitting = false; }, 0);
+        }, true);
+
+        // The site opens WhatsApp with window.open only after the form passes its checks
+        var open = window.open;
+        window.open = function (url) {
+          if (url && WA.test(String(url))) send(submitting ? FORM : WHATSAPP);
+          return open.apply(window, arguments);
+        };
+      })();
     </script>
   </head>
   <body class="bg-white text-gray-900 font-sans selection:bg-[#FF7900] selection:text-white antialiased overflow-x-hidden">

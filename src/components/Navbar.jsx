@@ -47,7 +47,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center focus:outline-none shrink-0 py-0.5">
             <img
               src="/logo-transparent.png"
-              alt="AARYA TOURIST SERVICE - Luxury On Wheels"
+              alt="ARYA TOURIST SERVICE - Luxury On Wheels"
               className="h-11 sm:h-12 lg:h-13 xl:h-14 w-auto object-contain transition-transform hover:scale-[1.02]"
               width="160"
               height="56"
@@ -83,7 +83,7 @@ export default function Navbar() {
           {/* Header Action Button - Desktop "BOOK NOW ->" */}
           <div className="hidden lg:flex items-center gap-3">
             <a
-              href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to book a bus.")}
+              href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to book a bus.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-orange-gradient px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-2 shadow-md shadow-orange-500/20 hover:brightness-105 active:scale-95 transition-all"
@@ -97,7 +97,7 @@ export default function Navbar() {
           {/* Mobile Right Controls: Orange "Book Now" Button + Hamburger Menu */}
           <div className="flex lg:hidden items-center gap-2.5">
             <a
-              href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to book a bus.")}
+              href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to book a bus.")}
               target="_blank"
               rel="noopener noreferrer"
               className="btn-orange-gradient px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl text-xs font-bold text-white flex items-center gap-1.5 shadow-sm active:scale-95 transition-all"
@@ -142,7 +142,7 @@ export default function Navbar() {
 
           <div className="pt-2 border-t border-gray-100">
             <a
-              href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to book a bus.")}
+              href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to book a bus.")}
               target="_blank"
               rel="noopener noreferrer"
               className="w-full btn-orange-gradient py-2.5 rounded-full text-xs font-bold text-center flex items-center justify-center gap-2"

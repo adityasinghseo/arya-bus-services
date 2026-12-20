@@ -64,7 +64,7 @@ export default function Destinations() {
             </p>
           </div>
           <a
-            href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to enquire about bus travel to popular destinations.")}
+            href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to enquire about bus travel to popular destinations.")}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF7900] hover:text-[#FF3D18] self-start sm:self-auto"

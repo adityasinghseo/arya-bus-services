@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { 
   User, Phone, MapPin, Calendar, Users, Bus, 
   ChevronDown, ArrowRight, Camera
@@ -49,7 +50,7 @@ export default function Hero() {
     e.preventDefault();
     if (!validateForm()) return;
 
-    let msg = `*NEW BOOKING ENQUIRY - AARYA TOURIST SERVICE*\n\n`;
+    let msg = `*NEW BOOKING ENQUIRY - ARYA TOURIST SERVICE*\n\n`;
     msg += `👤 *Full Name:* ${formData.fullName.trim()}\n`;
     msg += `📞 *Mobile Number:* ${formData.phone.trim()}\n`;
     msg += `📍 *Pickup Location:* ${formData.pickup.trim()}\n`;
@@ -80,9 +81,10 @@ export default function Hero() {
             {/* Real HD Bus Photograph – High quality, no slider, no badge */}
             <img
               src="/images/hero-bus-hd.jpg"
-              alt="AARYA TOURIST SERVICE BharatBenz Luxury Bus"
+              alt="ARYA TOURIST SERVICE BharatBenz Luxury Bus"
               className="w-full h-full object-cover object-center"
               loading="eager"
+              decoding="sync"
             />
             
             {/* Dark gradient overlay for bottom-left text visibility */}
@@ -91,15 +93,15 @@ export default function Hero() {
             {/* Heading & Supporting Text Over Lower-Left of Bus Image (Moved slightly up & single line on desktop) */}
             <div className="absolute bottom-8 sm:bottom-10 lg:bottom-12 xl:bottom-14 left-5 sm:left-8 lg:left-12 xl:left-16 right-5 z-10">
               <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-[32px] xl:text-[34px] font-display font-extrabold text-white leading-[1.18] mb-1.5 drop-shadow-md">
-                Every Journey,<br />
+                Bus &amp; Tempo Traveller<br />
                 <span className="text-[#FF7900]">
-                  A Better Experience
+                  on Rent
                 </span>
               </h1>
               
               {/* Supporting text stays on a single line on desktop */}
               <p className="text-xs sm:text-sm lg:text-[13.5px] text-gray-200/95 font-medium whitespace-normal lg:whitespace-nowrap drop-shadow">
-                Comfortable buses for family trips, weddings and group travel.
+                Bus on rent in Delhi, Gurgaon, Noida &amp; Faridabad for tours &amp; weddings.
               </p>
             </div>
 
@@ -302,9 +304,19 @@ export default function Hero() {
 
               </form>
 
-              {/* Direct WhatsApp Callout */}
-              <div className="text-center pt-2 border-t border-gray-100 text-[10.5px] text-gray-400">
-                Direct WhatsApp Helpline: <strong className="text-gray-700">{ATS_DISPLAY_PHONE}</strong>
+              {/* Direct Call & WhatsApp Callout */}
+              <div className="text-center pt-2 border-t border-gray-100 text-[10.5px] text-gray-500">
+                Direct Helpline:{' '}
+                <a
+                  href={`tel:+${ATS_PHONE}`}
+                  className="font-bold text-gray-800 hover:text-[#FF7900] transition-colors"
+                >
+                  {ATS_DISPLAY_PHONE}
+                </a>
+                <span className="mx-1.5 text-gray-300">•</span>
+                <Link to="/privacy-policy" className="hover:text-[#FF7900] underline transition-colors">
+                  Privacy Policy
+                </Link>
               </div>
 
             </div>

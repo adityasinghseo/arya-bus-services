@@ -88,7 +88,7 @@ export default function Testimonials() {
             </div>
             <div>
               <h4 className="text-xs sm:text-sm font-bold text-gray-900">
-                Have You Travelled with Aarya Tourist Service?
+                Have You Travelled with Arya Tourist Service?
               </h4>
               <p className="text-[11px] text-gray-500">
                 Share your journey experience with fellow travellers on Google Maps.

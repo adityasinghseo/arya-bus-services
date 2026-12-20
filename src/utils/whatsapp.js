@@ -21,7 +21,7 @@ export function createBookingEnquiryMessage({
   tripType,
   requirements
 }) {
-  let msg = `*NEW BOOKING ENQUIRY - AARYA TOURIST SERVICE*\n\n`;
+  let msg = `*NEW BOOKING ENQUIRY - ARYA TOURIST SERVICE*\n\n`;
   msg += `👤 *Name:* ${fullName}\n`;
   msg += `📞 *Mobile:* ${phone}\n`;
   if (email) msg += `✉️ *Email:* ${email}\n`;
@@ -38,20 +38,20 @@ export function createBookingEnquiryMessage({
 }
 
 export function createVehicleEnquiryMessage(vehicleName) {
-  return `*VEHICLE TARIFF ENQUIRY - AARYA TOURIST SERVICE*\n\n` +
-    `Hello Aarya Tourist Service, I am interested in checking availability and price quote for *${vehicleName}*.\n\n` +
+  return `*VEHICLE TARIFF ENQUIRY - ARYA TOURIST SERVICE*\n\n` +
+    `Hello Arya Tourist Service, I am interested in checking availability and price quote for *${vehicleName}*.\n\n` +
     `Please share pricing per kilometer / day, inclusions, and booking process.`;
 }
 
 export function createDestinationEnquiryMessage(destName) {
-  return `*DESTINATION TOUR ENQUIRY - AARYA TOURIST SERVICE*\n\n` +
+  return `*DESTINATION TOUR ENQUIRY - ARYA TOURIST SERVICE*\n\n` +
     `Hello, I want to plan a group journey / bus booking to *${destName}*.\n\n` +
     `Kindly share suitable vehicle options, itinerary recommendations, and quotation.`;
 }
 
 export function createServiceEnquiryMessage(serviceTitle) {
-  return `*SERVICE ENQUIRY - AARYA TOURIST SERVICE*\n\n` +
-    `Hello, I would like to inquire about *${serviceTitle}* with Aarya Tourist Service.\n\n` +
+  return `*SERVICE ENQUIRY - ARYA TOURIST SERVICE*\n\n` +
+    `Hello, I would like to inquire about *${serviceTitle}* with Arya Tourist Service.\n\n` +
     `Kindly provide details, fleet options, and booking assistance.`;
 }
 

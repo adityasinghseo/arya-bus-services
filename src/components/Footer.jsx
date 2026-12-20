@@ -20,7 +20,7 @@ export default function Footer() {
             <Link to="/" className="inline-block bg-white p-2 rounded-xl shadow-sm">
               <img
                 src="/logo-transparent.png"
-                alt="AARYA TOURIST SERVICE - Luxury On Wheels"
+                alt="ARYA TOURIST SERVICE - Luxury On Wheels"
                 className="h-10 w-auto object-contain"
                 width="130"
                 height="44"
@@ -30,7 +30,7 @@ export default function Footer() {
               LUXURY ON WHEELS
             </div>
             <p className="text-xs text-gray-400 leading-relaxed max-w-sm">
-              AARYA TOURIST SERVICE is a premier Indian tourist bus rental and passenger transportation provider offering verified, air-suspended luxury coaches, tempo travellers, and executive group mobility across India.
+              ARYA TOURIST SERVICE is a premier Indian tourist bus rental and passenger transportation provider offering verified, air-suspended luxury coaches, tempo travellers, and executive group mobility across India.
             </p>
           </div>
 
@@ -42,11 +42,14 @@ export default function Footer() {
             <ul className="space-y-2 text-xs">
               <li><Link to="/" className="hover:text-[#FF7900] transition-colors">Home</Link></li>
               <li><Link to="/about" className="hover:text-[#FF7900] transition-colors">About Us</Link></li>
+              <li><Link to="/bus-on-rent-delhi-ncr" className="hover:text-[#FF7900] transition-colors">Bus on Rent in Delhi NCR</Link></li>
+              <li><Link to="/tempo-traveller-on-rent-delhi-ncr" className="hover:text-[#FF7900] transition-colors">Tempo Traveller on Rent</Link></li>
               <li><Link to="/fleet" className="hover:text-[#FF7900] transition-colors">Our Fleet</Link></li>
               <li><Link to="/services" className="hover:text-[#FF7900] transition-colors">Our Services</Link></li>
               <li><Link to="/tour-travel" className="hover:text-[#FF7900] transition-colors">Tour & Travel</Link></li>
               <li><Link to="/gallery" className="hover:text-[#FF7900] transition-colors">Vehicle Gallery</Link></li>
               <li><Link to="/contact" className="hover:text-[#FF7900] transition-colors">Contact Us</Link></li>
+              <li><Link to="/privacy-policy" className="hover:text-[#FF7900] transition-colors">Privacy Policy</Link></li>
             </ul>
           </div>
 
@@ -102,7 +105,7 @@ export default function Footer() {
                 </div>
                 <div>
                   <div className="text-[10px] text-gray-400">Direct Calling</div>
-                  <a href={`tel:${ATS_PHONE}`} className="hover:text-white font-bold">
+                  <a href={`tel:+${ATS_PHONE}`} className="hover:text-white font-bold">
                     {ATS_DISPLAY_PHONE}
                   </a>
                 </div>
@@ -116,7 +119,7 @@ export default function Footer() {
                 <div>
                   <div className="text-[10px] text-gray-400">WhatsApp Booking</div>
                   <a
-                    href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to make an enquiry.")}
+                    href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to make an enquiry.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#25D366] hover:text-[#3ce67d] font-semibold flex items-center gap-1 transition-colors"
@@ -133,7 +136,7 @@ export default function Footer() {
                 <div className="flex flex-wrap items-center gap-2">
                   {/* WhatsApp Quick Chat */}
                   <a
-                    href={getWhatsAppUrl("Hello Aarya Tourist Service, I would like to make an enquiry.")}
+                    href={getWhatsAppUrl("Hello Arya Tourist Service, I would like to make an enquiry.")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="h-8 px-2.5 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-200 border border-gray-700/80 flex items-center gap-1.5 transition-colors text-xs font-semibold"
@@ -180,10 +183,16 @@ export default function Footer() {
         {/* Copyright Information */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
           <div>
-            © {new Date().getFullYear()} <strong className="text-gray-300 font-semibold">AARYA TOURIST SERVICE</strong>. All rights reserved.
+            © {new Date().getFullYear()} <strong className="text-gray-300 font-semibold">ARYA TOURIST SERVICE</strong>. All rights reserved.
           </div>
-          <div className="text-gray-400 text-[11px]">
-            Brand Tagline: <span className="text-[#FF7900] font-semibold">LUXURY ON WHEELS</span>
+          <div className="text-gray-400 text-[11px] flex items-center gap-3">
+            <Link to="/privacy-policy" className="hover:text-[#FF7900] underline transition-colors">
+              Privacy Policy
+            </Link>
+            <span className="text-gray-700">|</span>
+            <span>
+              <span className="text-[#FF7900] font-semibold">LUXURY ON WHEELS</span>
+            </span>
           </div>
         </div>
 

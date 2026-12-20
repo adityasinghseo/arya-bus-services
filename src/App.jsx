@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import PageMeta from './components/PageMeta';
 import FloatingWhatsApp from './components/FloatingWhatsApp';
 import LightboxModal from './components/LightboxModal';
 
@@ -14,6 +15,9 @@ import FleetPage from './pages/FleetPage';
 import TourTravelPage from './pages/TourTravelPage';
 import GalleryPage from './pages/GalleryPage';
 import ContactPage from './pages/ContactPage';
+import DelhiNcrPage from './pages/DelhiNcrPage';
+import TempoTravellerPage from './pages/TempoTravellerPage';
+import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 
 export default function App() {
   const [lightboxState, setLightboxState] = useState({
@@ -47,6 +51,7 @@ export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <PageMeta />
       <div className="min-h-screen bg-white text-gray-900 flex flex-col font-sans selection:bg-[#FF7900] selection:text-white">
         
         {/* Consistent Sticky Header across all pages */}
@@ -65,8 +70,11 @@ export default function App() {
               element={<GalleryPage onOpenLightbox={handleOpenLightbox} />}
             />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/bus-on-rent-delhi-ncr" element={<DelhiNcrPage />} />
+            <Route path="/tempo-traveller-on-rent-delhi-ncr" element={<TempoTravellerPage onOpenLightbox={handleOpenLightbox} />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
             {/* Fallback to Home */}
-            <Route path="*" element={<HomePage />} />
+            <Route path="*" element={<HomePage onOpenLightbox={handleOpenLightbox} />} />
           </Routes>
         </main>
 

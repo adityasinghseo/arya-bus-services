@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 export default function Gallery({ onOpenLightbox }) {
   const galleryItems = [
     {
-      title: "Official Aarya Tourist Coach",
+      title: "Official Arya Tourist Coach",
       subtitle: "27 Seater Pushback AC (UK07PA4509)",
       image: "/images/fleet/vehicles/coach-27s-uk07pa4509/photo-2.jpg",
       tag: "Official Coach"
@@ -19,7 +19,7 @@ export default function Gallery({ onOpenLightbox }) {
     {
       title: "33 Seater Business Class Coach",
       subtitle: "Executive Luxury Coach (UK08 PA 5553)",
-      image: "/images/fleet/vehicles/coach-33s-uk08pa-5553/photo-2.jpg",
+      image: "/images/fleet/vehicles/coach-33s-uk08-pa-5553/photo-2.jpg",
       tag: "Business Class"
     },
     {

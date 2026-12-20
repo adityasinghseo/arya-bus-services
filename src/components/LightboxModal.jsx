@@ -72,7 +72,7 @@ export default function LightboxModal({ item, currentIndex, itemsList, onClose, 
           </div>
 
           <a
-            href={getWhatsAppUrl(`Hello Aarya Tourist Service, I saw this bus in your gallery: ${item.title}. Can you share details?`)}
+            href={getWhatsAppUrl(`Hello Arya Tourist Service, I saw this bus in your gallery: ${item.title}. Can you share details?`)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-orange-gradient px-4 py-2 rounded-lg text-xs font-bold text-white flex items-center gap-1.5 self-start sm:self-auto"

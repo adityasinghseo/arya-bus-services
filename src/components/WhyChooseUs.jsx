@@ -33,7 +33,7 @@ export default function WhyChooseUs() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
           <span className="text-[11px] font-extrabold uppercase tracking-widest text-[#FF7900] block mb-1">
-            WHY AARYA
+            WHY ARYA
           </span>
           <h2 className="text-2xl sm:text-3xl font-display font-extrabold text-gray-900 tracking-tight mb-2">
             Why Choose Us

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, Check } from 'lucide-react';
+import { ArrowRight, Check, Phone } from 'lucide-react';
 import WhatsAppIcon from '../components/icons/WhatsAppIcon';
 import { createServiceEnquiryMessage, getWhatsAppUrl } from '../utils/whatsapp';
 
@@ -92,13 +92,13 @@ export default function ServicesPage() {
       <div className="bg-gray-900 text-white py-16 sm:py-20 text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <span className="text-xs font-bold uppercase tracking-widest text-[#FF7900] block mb-2">
-            Aarya Tourist Service
+            Arya Tourist Service
           </span>
           <h1 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight mb-4">
-            Our Services
+            Bus on Rent &amp; Group Travel Services
           </h1>
           <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto font-normal">
-            Comprehensive tourist transportation solutions tailored to your travel plans, passenger count, and itinerary.
+            Tourist bus on rent in Delhi, Gurgaon, Noida &amp; Faridabad for weddings, corporate travel, pilgrimage yatras, and outstation tours.
           </p>
         </div>
       </div>
@@ -151,7 +151,7 @@ export default function ServicesPage() {
                     ))}
                   </div>
 
-                  <div className="pt-4">
+                  <div className="pt-4 flex flex-wrap items-center gap-3">
                     <a
                       href={getWhatsAppUrl(createServiceEnquiryMessage(service.title))}
                       target="_blank"
@@ -161,12 +161,49 @@ export default function ServicesPage() {
                       <WhatsAppIcon className="w-4 h-4" fill="white" />
                       <span>Enquire for {service.title}</span>
                     </a>
+                    <a
+                      href="tel:+917500591700"
+                      className="px-5 py-2.5 rounded-xl border border-gray-300 hover:bg-gray-50 text-gray-800 text-xs font-bold uppercase tracking-wider inline-flex items-center gap-1.5 transition-colors"
+                    >
+                      <Phone className="w-3.5 h-3.5 text-[#FF7900]" />
+                      <span>Call Now</span>
+                    </a>
                   </div>
                 </div>
               </div>
             );
           })}
 
+        </div>
+      </section>
+
+      {/* Bottom Booking Callout */}
+      <section className="py-12 bg-gray-50 border-t border-gray-100 text-center">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+          <h2 className="text-xl sm:text-2xl font-display font-extrabold text-gray-900">
+            Need a Custom Group Bus Quote?
+          </h2>
+          <p className="text-xs sm:text-sm text-gray-600">
+            Share your dates, pickup city, and passenger count. We confirm vehicle availability and send a clear quote before booking.
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <a
+              href="tel:+917500591700"
+              className="px-6 py-2.5 rounded-xl border border-gray-300 hover:bg-white text-gray-900 text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 transition-colors"
+            >
+              <Phone className="w-3.5 h-3.5 text-[#FF7900]" />
+              <span>Call +91 75005 91700</span>
+            </a>
+            <a
+              href={getWhatsAppUrl("Hello Arya Tourist Service, I would like a quote for bus rental services.")}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-orange-gradient px-6 py-2.5 rounded-xl text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2"
+            >
+              <WhatsAppIcon className="w-4 h-4" fill="white" />
+              <span>Get Quote on WhatsApp</span>
+            </a>
+          </div>
         </div>
       </section>
 
